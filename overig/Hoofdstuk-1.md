@@ -1,0 +1,1 @@
+## Hoofdstuk1 · Gelijke behandeling van personen ongeacht hun godsdienst, levensovertuiging, politieke gezindheid, ras, geslacht, nationaliteit, hetero- of homoseksuele gerichtheid of burgerlijke staat

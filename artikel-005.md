@@ -1,0 +1,43 @@
+## Artikel 5
+
+1
+
+Onderscheid is verboden bij:
+
+a. de aanbieding van een betrekking en de behandeling bij de vervulling van een openstaande betrekking;
+
+b. het aangaan en het beëindigen van een arbeidsverhouding;
+
+c. het aanstellen tot ambtenaar en het beëindigen van het dienstverband van een ambtenaar;
+
+d. arbeidsvoorwaarden;
+
+e. het laten volgen van onderwijs, scholing en vorming tijdens of voorafgaand aan een arbeidsverhouding en
+
+f. bevordering.
+
+2
+
+Het eerste lid laat onverlet:
+
+a. de vrijheid van een instelling op godsdienstige of levensbeschouwelijke grondslag om eisen te stellen, die gelet op het doel van de instelling, nodig zijn voor de vervulling van een functie, waarbij deze eisen niet mogen leiden tot onderscheid op grond van het enkele feit van politieke gezindheid, ras, geslacht, nationaliteit, hetero- of homoseksuele gerichtheid of burgerlijke staat;
+
+b. de vrijheid van een instelling op politieke grondslag om eisen te stellen, die gelet op het doel van de instelling, nodig zijn voor de vervulling van een functie, waarbij deze eisen niet mogen leiden tot onderscheid op grond van het enkele feit van ras, geslacht, nationaliteit, hetero- of homoseksuele gerichtheid of burgerlijke staat en
+
+c. de vrijheid van een instelling van bijzonder onderwijs om eisen te stellen over de vervulling van een functie, die, gelet op het doel van de instelling, nodig zijn voor de verwezenlijking van haar grondslag, waarbij deze eisen niet mogen leiden tot onderscheid op grond van het enkele feit van politieke gezindheid, ras, geslacht, nationaliteit, hetero- of homoseksuele gerichtheid of burgerlijke staat.
+
+3
+
+Het eerste lid is niet van toepassing op eisen, die, gelet op het privé-karakter van de werkverhouding in redelijkheid aan een werkverhouding kunnen worden gesteld.
+
+4
+
+Het eerste lid is niet van toepassing op eisen met betrekking tot de politieke gezindheid die in redelijkheid kunnen worden gesteld in verband met de vervulling van functies in bestuursorganen en adviesorganen.
+
+5
+
+Het eerste lid is niet van toepassing op eisen met betrekking tot de politieke gezindheid die in redelijkheid kunnen worden gesteld in verband met de vervulling van vertrouwensfuncties.
+
+6
+
+Het eerste lid, onderdeel d, is niet van toepassing op onderscheid op grond van burgerlijke staat met betrekking tot nabestaandenpensioen-voorzieningen en met betrekking tot aanspraken op pensioen die vóór de datum van inwerkingtreding van artikel I, onderdeel B, van de wet van 21 december 2000, houdende wijziging van de Pensioen- en spaarfondsenwet en enige andere wetten in verband met het recht van keuze voor ouderdomspensioen in plaats van nabestaandenpensioen en gelijke behandeling van mannen en vrouwen (Stb. 625), zijn opgebouwd.

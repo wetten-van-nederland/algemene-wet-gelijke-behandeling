@@ -1,0 +1,1 @@
+Wet van 2 maart 1994, houdende algemene regels ter bescherming tegen discriminatie op grond van godsdienst, levensovertuiging, politieke gezindheid, ras, geslacht, nationaliteit, hetero- of homoseksuele gerichtheid of burgerlijke staat

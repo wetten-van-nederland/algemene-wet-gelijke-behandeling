@@ -1,0 +1,21 @@
+## Artikel 7
+
+1
+
+Onderscheid is verboden bij het aanbieden van goederen of diensten en bij het sluiten, uitvoeren of beëindigen van overeenkomsten ter zake, alsmede bij het geven van advies of voorlichting over school- of beroepskeuze, indien dit geschiedt:
+
+a. in de uitoefening van een beroep of bedrijf;
+
+b. door de openbare dienst;
+
+c. door instellingen die werkzaam zijn op het gebied van volkshuisvesting, welzijn, gezondheidszorg, cultuur of onderwijs of
+
+d. door natuurlijke personen die niet handelen in de uitoefening van een beroep of bedrijf, voor zover het aanbod in het openbaar geschiedt.
+
+2
+
+Het eerste lid, onderdeel c, laat onverlet de vrijheid van een instelling van bijzonder onderwijs om bij de toelating en ten aanzien van de deelname aan het onderwijs eisen te stellen, die gelet op het doel van de instelling nodig zijn voor de verwezenlijking van haar grondslag, waarbij deze eisen niet mogen leiden tot onderscheid op grond van het enkele feit van politieke gezindheid, ras, geslacht, nationaliteit, hetero- of homoseksuele gerichtheid of burgerlijke staat. Onderscheid op grond van geslacht is alleen toegestaan, indien de eigen aard van de instelling dit eist en voor leerlingen van beide geslachten gelijkwaardige voorzieningen aanwezig zijn.
+
+3
+
+Het eerste lid, onderdelen a en d, is niet van toepassing op eisen die gelet op het privé-karakter van de omstandigheden waarop de rechtsverhouding ziet in redelijkheid kunnen worden gesteld.

@@ -1,0 +1,3 @@
+## Artikel 9
+
+Bedingen in strijd met deze wet zijn nietig.

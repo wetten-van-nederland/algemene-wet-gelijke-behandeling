@@ -1,0 +1,3 @@
+## Artikel 35
+
+Deze wet wordt aangehaald als: Algemene wet gelijke behandeling.
