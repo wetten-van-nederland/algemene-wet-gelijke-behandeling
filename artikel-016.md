@@ -16,10 +16,10 @@ De benoeming van de leden en de plaatsvervangende leden geschiedt door Onze Mini
 
 De artikelen 46c, 46d, tweede lid, 46f, 46g,46i, met uitzondering van het eerste lid, onderdeel c, 46j, 46l, eerste lid, met uitzondering van onderdeel c, en derde lid, 46m, 46n, 46o en 46p van de Wet rechtspositie rechterlijke ambtenaren zijn van overeenkomstige toepassing, met dien verstande dat:
 
-a. de disciplinaire maatregel als bedoeld in artikel 46c, eerste lid, ten aanzien van de leden van de Commissie door de voorzitter van het College wordt opgelegd;
+a. de disciplinaire maatregel, bedoeld in artikel 46c, eerste lid, ten aanzien van de leden van de Commissie door de voorzitter van het College wordt opgelegd;
 
 b. het in artikel 46c, eerste lid, onderdeel b, genoemde verbod zich in een onderhoud of een gesprek in te laten met partijen of haar advocaten, procureurs of gemachtigden of een bijzondere inlichting of schriftelijk stuk van hen aan te nemen niet op de leden van de Commissie van toepassing is.
 
 5
 
-De benoeming van de leden en van de plaatsvervangende leden geschiedt voor een tijdvak van ten hoogste zes jaren. Herbenoeming is terstond mogelijk. Op eigen verzoek worden zij door de Minister van Justitie ontslagen.
+De benoeming van de leden en van de plaatsvervangende leden geschiedt voor een tijdvak van ten hoogste zes jaar. Herbenoeming is terstond mogelijk. Op eigen verzoek worden zij door de Minister van Justitie ontslagen.
