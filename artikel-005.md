@@ -6,15 +6,21 @@ Onderscheid is verboden bij:
 
 a. de aanbieding van een betrekking en de behandeling bij de vervulling van een openstaande betrekking;
 
-b. het aangaan en het beëindigen van een arbeidsverhouding;
+b
 
-c. het aanstellen tot ambtenaar en het beëindigen van het dienstverband van een ambtenaar;
+arbeidsbemiddeling;
 
-d. arbeidsvoorwaarden;
+c. het aangaan en het beëindigen van een arbeidsverhouding;
 
-e. het laten volgen van onderwijs, scholing en vorming tijdens of voorafgaand aan een arbeidsverhouding en
+d. het aanstellen tot ambtenaar en het beëindigen van het dienstverband van een ambtenaar;
 
-f. bevordering.
+e. arbeidsvoorwaarden;
+
+f. het laten volgen van onderwijs, scholing en vorming tijdens of voorafgaand aan een arbeidsverhouding;
+
+g. bevordering;
+
+h. arbeidsomstandigheden.
 
 2
 

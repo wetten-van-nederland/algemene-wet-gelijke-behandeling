@@ -2,7 +2,7 @@
 
 1
 
-Het in deze wet neergelegde verbod van onderscheid geldt niet ten aanzien van indirect onderscheid dat objectief gerechtvaardigd is.
+Het in deze wet neergelegde verbod van onderscheid geldt niet ten aanzien van indirect onderscheid indien dat onderscheid objectief gerechtvaardigd wordt door een legitiem doel en de middelen voor het bereiken van dat doel passend en noodzakelijk zijn.
 
 2
 
@@ -14,11 +14,15 @@ b. in gevallen waarin het de bescherming van de vrouw betreft, met name in verba
 
 3
 
-Het in deze wet neergelegde verbod van onderscheid geldt niet, indien het onderscheid tot doel heeft vrouwen of personen behorende tot een bepaalde etnische of culturele minderheidsgroep een bevoorrechte positie toe te kennen ten einde feitelijke ongelijkheden op te heffen of te verminderen en het onderscheid in een redelijke verhouding staat tot dat doel.
+Het in deze wet neergelegde verbod van onderscheid geldt niet, indien het onderscheid een specifieke maatregel betreft die tot doel heeft vrouwen of personen behorende tot een bepaalde etnische of culturele minderheidsgroep een bevoorrechte positie toe te kennen ten einde feitelijke nadelen verband houdende met de gronden ras of geslacht op te heffen of te verminderen en het onderscheid in een redelijke verhouding staat tot dat doel.
 
 4
 
-Het in deze wet neergelegde verbod van onderscheid op grond van ras geldt niet in gevallen waarin uiterlijke kenmerken die samenhangen met het ras van een persoon bepalend zijn.
+Het in deze wet neergelegde verbod van onderscheid op grond van ras geldt niet:
+
+a. in gevallen waarin uiterlijke kenmerken die samenhangen met het ras van een persoon bepalend zijn, mits het doel legitiem en het vereiste evenredig aan dat doel is;
+
+b. indien het onderscheid betrekking heeft op uiterlijke kenmerken die samenhangen met het ras van een persoon en vanwege de aard van de betrokken specifieke beroepsactiviteit of de context waarin deze wordt uitgeoefend, een wezenlijk en bepalend beroepsvereiste vormt, mits het doel legitiem is en het vereiste evenredig aan dat doel is.
 
 5
 

@@ -2,7 +2,7 @@
 
 1
 
-Beëindiging van de arbeidsverhouding door de werkgever in strijd met artikel 5 of wegens de omstandigheid dat de werknemer in of buiten rechte een beroep heeft gedaan op artikel 5, is vernietigbaar.
+Beëindiging van de arbeidsverhouding door de werkgever in strijd met artikel 5, wegens de omstandigheid dat de werknemer in of buiten rechte een beroep heeft gedaan op artikel 5 of terzake bijstand heeft verleend, is vernietigbaar.
 
 2
 

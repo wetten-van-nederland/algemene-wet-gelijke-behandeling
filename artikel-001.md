@@ -2,7 +2,7 @@
 
 In deze wet en de daarop berustende bepalingen wordt verstaan onder:
 
-a. onderscheid: direct en indirect onderscheid;
+a. onderscheid: direct en indirect onderscheid, alsmede de opdracht daartoe;
 
 b. direct onderscheid: onderscheid tussen personen op grond van godsdienst, levensovertuiging, politieke gezindheid, ras, geslacht, nationaliteit, hetero- of homoseksuele gerichtheid of burgerlijke staat;
 

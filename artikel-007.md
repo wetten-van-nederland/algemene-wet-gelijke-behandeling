@@ -2,7 +2,7 @@
 
 1
 
-Onderscheid is verboden bij het aanbieden van goederen of diensten en bij het sluiten, uitvoeren of beëindigen van overeenkomsten ter zake, alsmede bij het geven van advies of voorlichting over school- of beroepskeuze, indien dit geschiedt:
+Onderscheid is verboden bij het aanbieden van of verlenen van toegang tot goederen of diensten en bij het sluiten, uitvoeren of beëindigen van overeenkomsten ter zake, alsmede bij het geven van loopbaanoriëntatie en advies of voorlichting over school- of beroepskeuze, indien dit geschiedt:
 
 a. in de uitoefening van een beroep of bedrijf;
 
