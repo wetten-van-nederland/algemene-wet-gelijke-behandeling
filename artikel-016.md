@@ -2,7 +2,7 @@
 
 1
 
-De Commissie bestaat uit negen leden - onder wie een voorzitter en twee ondervoorzitters - en evenzovele plaatsvervangende leden.
+De Commissie bestaat uit negen leden, onder wie een voorzitter en twee ondervoorzitters. Voorts kunnen plaatsvervangende leden worden benoemd.
 
 2
 

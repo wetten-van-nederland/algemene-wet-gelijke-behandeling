@@ -14,4 +14,8 @@ d. de openbaarmaking van haar oordeel, bedoeld in artikel 13, derde lid.
 
 2
 
-Bij algemene maatregel van bestuur worden de bezoldiging, de vergoeding van reis- en verblijfkosten en de verdere vergoedingen van de leden en de plaatsvervangende leden van de Commissie vastgesteld en worden regels gesteld omtrent het recht op wachtgeld van de leden van de Commissie na het verstrijken van het tijdvak waarvoor zij zijn benoemd.
+De leden van de Commissie genieten een bezoldiging voor hun werkzaamheden. Over hun rechtspositie worden nadere regels gesteld bij algemene maatregel van bestuur. Deze regels hebben in ieder geval betrekking op aanstelling en loopbaanvorming, bezoldiging, toelagen, toeslagen, vergoedingen, rechten en plichten bij reorganisaties, disciplinaire straffen, schorsing en ontslag.
+
+3
+
+De plaatsvervangende leden genieten een zittingsgeld voor hun werkzaamheden, alsmede een vergoeding van reis- en verblijfkosten.

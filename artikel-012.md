@@ -2,7 +2,7 @@
 
 1
 
-De Commissie kan op schriftelijk verzoek onderzoeken of een onderscheid is of wordt gemaakt als bedoeld in deze wet, de Wet gelijke behandeling van mannen en vrouwen of artikel 646 van Boek 7 van het Burgerlijk Wetboek, en haar oordeel daaromtrent kenbaar maken. Voorts kan de Commissie uit eigen beweging onderzoeken of zodanig onderscheid stelselmatig wordt gemaakt in de openbare dienst of binnen één of meer sectoren van het maatschappelijk leven, en haar oordeel daarover kenbaar maken.
+De Commissie kan op schriftelijk verzoek onderzoeken of een onderscheid is of wordt gemaakt als bedoeld in deze wet, de Wet gelijke behandeling van mannen en vrouwen of artikel 646 van Boek 7 van het Burgerlijk Wetboek, en haar oordeel daaromtrent kenbaar maken. Voorts kan de Commissie uit eigen beweging onderzoeken of zodanig onderscheid stelselmatig wordt gemaakt en haar oordeel daarover kenbaar maken.
 
 2
 
