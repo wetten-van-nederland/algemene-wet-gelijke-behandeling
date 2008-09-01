@@ -18,7 +18,7 @@ De artikelen 46c, 46d, tweede lid, 46f, 46g,46i, met uitzondering van het eerste
 
 a. de disciplinaire maatregel, bedoeld in artikel 46c, eerste lid, ten aanzien van de leden van de Commissie door de voorzitter van het College wordt opgelegd;
 
-b. het in artikel 46c, eerste lid, onderdeel b, genoemde verbod zich in een onderhoud of een gesprek in te laten met partijen of haar advocaten, procureurs of gemachtigden of een bijzondere inlichting of schriftelijk stuk van hen aan te nemen niet op de leden van de Commissie van toepassing is.
+b. het in artikel 46c, eerste lid, onderdeel b, genoemde verbod zich in een onderhoud of een gesprek in te laten met partijen of haar advocaten of gemachtigden of een bijzondere inlichting of schriftelijk stuk van hen aan te nemen niet op de leden van de Commissie van toepassing is.
 
 5
 
