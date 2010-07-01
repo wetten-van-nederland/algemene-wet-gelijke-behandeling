@@ -6,7 +6,7 @@ De Commissie bestaat uit negen leden, onder wie een voorzitter en twee ondervoor
 
 2
 
-De voorzitter en de ondervoorzitters moeten voldoen aan de bij of krachtens artikel 1d van de Wet rechtspositie rechterlijke ambtenaren gestelde vereisten voor benoembaarheid tot rechterlijk ambtenaar.
+De voorzitter en de ondervoorzitters moeten voldoen aan de bij of krachtens artikel 5 van de Wet rechtspositie rechterlijke ambtenaren gestelde vereisten voor benoembaarheid tot rechterlijk ambtenaar.
 
 3
 
