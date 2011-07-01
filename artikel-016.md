@@ -23,3 +23,11 @@ b. het in artikel 46c, eerste lid, onderdeel b, genoemde verbod zich in een onde
 5
 
 De benoeming van de leden en van de plaatsvervangende leden geschiedt voor een tijdvak van ten hoogste zes jaar. Herbenoeming is terstond mogelijk. Op eigen verzoek worden zij door de Minister van Justitie ontslagen.
+
+6
+
+De artikelen 13a tot en met 13g van de Wet op de rechterlijke organisatie zijn van overeenkomstige toepassing ten aanzien van gedragingen van de leden van de Commissie, met dien verstande dat:
+
+a. voor de overeenkomstige toepassing van die artikelen onder «het betrokken gerechtsbestuur» wordt verstaan: de voorzitter van de Commissie; en
+
+b. voor de overeenkomstige toepassing van artikel 13b, eerste lid, onderdelen b en c, onder «overeenkomstig artikel 26 of 75 een klacht» wordt verstaan: een klacht.
