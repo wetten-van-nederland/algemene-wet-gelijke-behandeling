@@ -18,4 +18,10 @@ Het eerste lid, onderdeel c, laat onverlet de vrijheid van een instelling van bi
 
 3
 
-Het eerste lid, onderdelen a en d, is niet van toepassing op eisen die gelet op het privé-karakter van de omstandigheden waarop de rechtsverhouding ziet in redelijkheid kunnen worden gesteld.
+Het eerste lid, onderdelen a en d, is niet van toepassing indien:
+
+a. de rechtsverhouding een privékarakter heeft,
+
+b. het verschil in behandeling berust op een kenmerk dat verband houdt met godsdienst, levensovertuiging, politieke gezindheid, geslacht, nationaliteit, hetero- of homoseksuele gerichtheid of burgerlijke staat, en
+
+c. het verschil in behandeling door een legitiem doel wordt gerechtvaardigd en de middelen voor het bereiken van dat doel passend en noodzakelijk zijn.

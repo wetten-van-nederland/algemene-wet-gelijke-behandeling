@@ -34,7 +34,13 @@ c. de vrijheid van een instelling van bijzonder onderwijs om eisen te stellen ov
 
 3
 
-Het eerste lid is niet van toepassing op eisen, die, gelet op het privé-karakter van de werkverhouding in redelijkheid aan een werkverhouding kunnen worden gesteld.
+Het eerste lid is niet van toepassing indien:
+
+a. de werkverhouding een privékarakter heeft,
+
+b. het verschil in behandeling berust op een kenmerk dat verband houdt met godsdienst, levensovertuiging, politieke gezindheid, ras, geslacht, nationaliteit, hetero- of homoseksuele gerichtheid of burgerlijke staat, en
+
+c. dat kenmerk vanwege de aard van de betrokken specifieke beroepsactiviteit of de context waarin deze wordt uitgeoefend, een wezenlijk en bepalend beroepsvereiste vormt, mits het doel legitiem is en het vereiste evenredig is aan dat doel.
 
 4
 
