@@ -28,9 +28,11 @@ Het eerste lid laat onverlet:
 
 a. de vrijheid van een instelling op godsdienstige of levensbeschouwelijke grondslag om eisen te stellen, die gelet op het doel van de instelling, nodig zijn voor de vervulling van een functie, waarbij deze eisen niet mogen leiden tot onderscheid op grond van het enkele feit van politieke gezindheid, ras, geslacht, nationaliteit, hetero- of homoseksuele gerichtheid of burgerlijke staat;
 
-b. de vrijheid van een instelling op politieke grondslag om eisen te stellen, die gelet op het doel van de instelling, nodig zijn voor de vervulling van een functie, waarbij deze eisen niet mogen leiden tot onderscheid op grond van het enkele feit van ras, geslacht, nationaliteit, hetero- of homoseksuele gerichtheid of burgerlijke staat en
+b. de vrijheid van een instelling op politieke grondslag om eisen te stellen, die gelet op het doel van de instelling, nodig zijn voor de vervulling van een functie, waarbij deze eisen niet mogen leiden tot onderscheid op grond van het enkele feit van ras, geslacht, nationaliteit, hetero- of homoseksuele gerichtheid of burgerlijke staat;
 
-c. de vrijheid van een instelling van bijzonder onderwijs om eisen te stellen over de vervulling van een functie, die, gelet op het doel van de instelling, nodig zijn voor de verwezenlijking van haar grondslag, waarbij deze eisen niet mogen leiden tot onderscheid op grond van het enkele feit van politieke gezindheid, ras, geslacht, nationaliteit, hetero- of homoseksuele gerichtheid of burgerlijke staat.
+c. de vrijheid van een instelling van bijzonder onderwijs om eisen te stellen over de vervulling van een functie, die, gelet op het doel van de instelling, nodig zijn voor de verwezenlijking van haar grondslag, waarbij deze eisen niet mogen leiden tot onderscheid op grond van het enkele feit van politieke gezindheid, ras, geslacht, nationaliteit, hetero- of homoseksuele gerichtheid of burgerlijke staat en
+
+d. de vrijheid van gemeenten om onderscheid te maken op grond van godsdienst of levensovertuiging ten aanzien van een ambtenaar of buitengewoon ambtenaar van de burgerlijke stand die in de uitoefening van zijn ambt onderscheid maakt, tenzij het door hem gemaakte onderscheid is gebaseerd op een algemeen verbindend voorschrift.
 
 3
 
