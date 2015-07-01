@@ -24,15 +24,19 @@ h. arbeidsomstandigheden.
 
 2
 
-Het eerste lid laat onverlet:
+Het eerste lid laat onverlet dat:
 
-a. de vrijheid van een instelling op godsdienstige of levensbeschouwelijke grondslag om eisen te stellen, die gelet op het doel van de instelling, nodig zijn voor de vervulling van een functie, waarbij deze eisen niet mogen leiden tot onderscheid op grond van het enkele feit van politieke gezindheid, ras, geslacht, nationaliteit, hetero- of homoseksuele gerichtheid of burgerlijke staat;
+a. een instelling op godsdienstige of levensbeschouwelijke grondslag,
 
-b. de vrijheid van een instelling op politieke grondslag om eisen te stellen, die gelet op het doel van de instelling, nodig zijn voor de vervulling van een functie, waarbij deze eisen niet mogen leiden tot onderscheid op grond van het enkele feit van ras, geslacht, nationaliteit, hetero- of homoseksuele gerichtheid of burgerlijke staat;
+b. een instelling van bijzonder onderwijs, of
 
-c. de vrijheid van een instelling van bijzonder onderwijs om eisen te stellen over de vervulling van een functie, die, gelet op het doel van de instelling, nodig zijn voor de verwezenlijking van haar grondslag, waarbij deze eisen niet mogen leiden tot onderscheid op grond van het enkele feit van politieke gezindheid, ras, geslacht, nationaliteit, hetero- of homoseksuele gerichtheid of burgerlijke staat en
+c. een instelling op politieke grondslag,
 
-d. de vrijheid van gemeenten om onderscheid te maken op grond van godsdienst of levensovertuiging ten aanzien van een ambtenaar of buitengewoon ambtenaar van de burgerlijke stand die in de uitoefening van zijn ambt onderscheid maakt, tenzij het door hem gemaakte onderscheid is gebaseerd op een algemeen verbindend voorschrift.
+ten aanzien van personen die voor haar werkzaam zijn onderscheid mag maken op grond van godsdienst, levensovertuiging of politieke gezindheid, voor zover deze kenmerken vanwege de aard van de betrokken specifieke beroepsactiviteit of de context waarin deze wordt uitgeoefend een wezenlijk, legitiem en gerechtvaardigd beroepsvereiste vormen, gezien de grondslag van de instelling. Een zodanig onderscheid mag niet verder gaan dan passend is, gelet op de houding van goede trouw en loyaliteit aan de grondslag van de instelling die van de voor haar werkzame personen mag worden verlangd, en mag niet leiden tot onderscheid op een andere in artikel 1 genoemde grond, onverminderd artikel 2, eerste lid.
+
+2a
+
+Het eerste lid laat tevens onverlet de vrijheid van gemeenten om onderscheid te maken op grond van godsdienst of levensovertuiging ten aanzien van een ambtenaar of buitengewoon ambtenaar van de burgerlijke stand die in de uitoefening van zijn ambt onderscheid maakt, tenzij het door hem gemaakte onderscheid is gebaseerd op een algemeen verbindend voorschrift.
 
 3
 

@@ -6,8 +6,10 @@ Onderscheid is verboden bij het lidmaatschap van of de betrokkenheid bij een wer
 
 2
 
-Het eerste lid laat onverlet:
+Het eerste lid laat onverlet dat:
 
-a. de vrijheid van een op godsdienstige of levensbeschouwelijke grondslag gebaseerde organisatie of vereniging om eisen te stellen, die gelet op haar doel, nodig zijn voor de verwezenlijking van haar grondslag, waarbij deze eisen niet mogen leiden tot onderscheid op grond van het enkele feit van politieke gezindheid, ras, geslacht, nationaliteit, hetero- of homoseksuele gerichtheid of burgerlijke staat en
+a. een op godsdienstige of levensbeschouwelijke grondslag gebaseerde organisatie of vereniging, of
 
-b. de vrijheid van een op politieke grondslag gebaseerde organisatie of vereniging om eisen te stellen, die gelet op haar doel, nodig zijn voor de verwezenlijking van haar grondslag, waarbij deze eisen niet mogen leiden tot onderscheid op grond van het enkele feit van ras, geslacht, nationaliteit, hetero- of homoseksuele gerichtheid of burgerlijke staat.
+b. een op politieke grondslag gebaseerde organisatie of vereniging,
+
+ten aanzien van personen die door een lidmaatschap of anderszins bij haar betrokken zijn onderscheid mag maken op grond van godsdienst, levensovertuiging of politieke gezindheid, voor zover deze kenmerken vanwege de aard van de betrokkenheid of de context waarin specifieke activiteiten worden uitgeoefend een wezenlijk, legitiem en gerechtvaardigd vereiste vormen, gezien de grondslag van de organisatie of vereniging. Een zodanig onderscheid mag niet verder gaan dan passend is, gelet op de houding van goede trouw en loyaliteit aan de grondslag van de organisatie of vereniging die van de daarbij betrokkenen mag worden verlangd, en mag niet leiden tot onderscheid op een andere in artikel 1 genoemde grond, onverminderd artikel 2, eerste lid.
