@@ -14,7 +14,7 @@ d. door natuurlijke personen die niet handelen in de uitoefening van een beroep 
 
 2
 
-Het eerste lid, onderdeel c, laat onverlet dat een instelling van bijzonder onderwijs bij de toelating en ten aanzien van de deelname aan het onderwijs onderscheid mag maken op grond van godsdienst, levensovertuiging of geslacht, voor zover deze kenmerken vanwege de aard van het onderwijs een wezenlijk, legitiem en gerechtvaardigd vereiste vormen, gezien de grondslag van de instelling. Onderscheid op grond van geslacht is slechts toegestaan, indien voor leerlingen van beide geslachten gelijkwaardige voorzieningen aanwezig zijn. Een zodanig onderscheid mag niet verder gaan dan passend is, gelet op de houding van goede trouw en loyaliteit aan de grondslag van de instelling die van leerlingen mag worden verlangd en mag niet leiden tot onderscheid op een andere in artikel 1 genoemde grond, onverminderd artikel 2, eerste lid.
+Het eerste lid, onderdeel c, laat onverlet dat een instelling van bijzonder onderwijs bij de toelating en ten aanzien van de deelname aan het onderwijs onderscheid mag maken op grond van godsdienst, levensovertuiging of geslacht, voor zover deze kenmerken vanwege de aard van het onderwijs een wezenlijk, legitiem en gerechtvaardigd vereiste vormen, gezien de grondslag van de instelling. Onderscheid op grond van geslacht is slechts toegestaan, indien voor alle leerlingen, ongeacht hun geslacht, gelijkwaardige voorzieningen aanwezig zijn. Een zodanig onderscheid mag niet verder gaan dan passend is, gelet op de houding van goede trouw en loyaliteit aan de grondslag van de instelling die van leerlingen mag worden verlangd en mag niet leiden tot onderscheid op een andere in artikel 1 genoemde grond, onverminderd artikel 2, eerste lid.
 
 3
 

@@ -8,9 +8,11 @@ Het in deze wet neergelegde verbod van onderscheid geldt niet ten aanzien van in
 
 Het in deze wet neergelegde verbod van onderscheid op grond van geslacht geldt niet:
 
-a. in gevallen waarin het geslacht bepalend is en
+a. in gevallen waarin het geslacht bepalend is;
 
-b. in gevallen waarin het de bescherming van de vrouw betreft, met name in verband met zwangerschap en moederschap.
+b. in gevallen waarin het de bescherming van de vrouw betreft, en
+
+c. in verband met zwangerschap en moederschap.
 
 3
 

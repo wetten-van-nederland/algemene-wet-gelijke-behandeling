@@ -12,4 +12,8 @@ c. indirect onderscheid: indien een ogenschijnlijk neutrale bepaling, maatstaf o
 
 2
 
+Onder onderscheid op grond van geslacht wordt mede verstaan onderscheid op grond van geslachtskenmerken, genderidentiteit en genderexpressie.
+
+3
+
 Onder direct onderscheid op grond van geslacht wordt mede verstaan onderscheid op grond van zwangerschap, bevalling en moederschap.
