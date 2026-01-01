@@ -12,7 +12,7 @@ arbeidsbemiddeling;
 
 c. het aangaan en het beëindigen van een arbeidsverhouding;
 
-d. het aanstellen of ontslaan van personen, op wie artikel 3 van de Ambtenarenwet 2017 van toepassing is;
+d. het aanstellen of ontslaan van personen, op wie artikel 3 van de Ambtenarenwet 2017 van toepassing is en het aanstellen of ontslaan van ambtenaren als bedoeld in de Ambtenarenwet BES;
 
 e. arbeidsvoorwaarden;
 

@@ -22,6 +22,7 @@
 - [Artikel 8a](artikel-008a.md)
 - [Artikel 9](artikel-009.md)
 - [Artikel 10](artikel-010.md)
+- [Artikel 11](artikel-011.md)
 - [Hoofdstuk3 · Slotbepalingen](overig/Hoofdstuk-3.md)
 - [Artikel 34](artikel-034.md)
 - [Artikel 35](artikel-035.md)

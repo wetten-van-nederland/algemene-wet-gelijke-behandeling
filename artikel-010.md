@@ -6,4 +6,4 @@ Indien degene die meent dat in zijn nadeel een onderscheid is of wordt gemaakt a
 
 2
 
-Het eerste lid is van overeenkomstige toepassing op vorderingen als bedoeld in artikel 305a van Boek 3 van het Burgerlijk Wetboek en op beroepen ingesteld in bestuursrechtelijke procedures door belanghebbenden in de zin van artikel 1:2, derde lid, van de Algemene wet bestuursrecht.
+Het eerste lid is van overeenkomstige toepassing op vorderingen als bedoeld in artikel 305a van Boek 3 van het Burgerlijk Wetboek of artikel 305a van Boek 3 van het Burgerlijk Wetboek BES en op beroepen ingesteld in bestuursrechtelijke procedures door belanghebbenden in de zin van artikel 1:2, derde lid, van de Algemene wet bestuursrecht of artikel 7, eerste lid, derde zin, van de Wet administratieve rechtspraak BES.
